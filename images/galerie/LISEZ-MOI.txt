@@ -1,0 +1,2 @@
+Déposez ici les photos de la galerie (format .jpg ou .webp, largeur 1600 px maximum).
+Puis ajoutez une ligne pour chaque photo dans le fichier galerie.js (à la racine du site).

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.ucab-ci.com/sitemap.xml
