@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=202612030958">
+<link rel="stylesheet" href="style.css?v=202612171312">
 <script>document.documentElement.classList.add('js')</script>
-<script src="script.js?v=202612030958" defer></script>
+<script src="script.js?v=202612171312" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -87,8 +87,7 @@
     <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
       <ul>
         <li><a href="index.html">Accueil</a></li>
-        <li><a href="a-propos.html">Qui sommes-nous</a></li>
-        <li><a href="president.html" aria-current="page">Le Président</a></li>
+        <li class="has-sub"><a href="a-propos.html" aria-current="true">Qui sommes-nous</a><button class="sub-toggle" type="button" aria-expanded="false" aria-label="Afficher le sous-menu Qui sommes-nous"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><ul class="sub-menu"><li><a href="a-propos.html">Présentation de l’Union</a></li><li><a href="president.html" aria-current="page">Le mot du Président</a></li></ul></li>
         <li><a href="filieres.html">Nos filières</a></li>
         <li><a href="galerie.html">Galerie</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -104,7 +103,7 @@
     <svg class="field-lines" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M0 80Q400 0 800 80"/><path d="M0 140Q400 60 800 140"/><path d="M0 200Q400 120 800 200"/><path d="M0 260Q400 180 800 260"/><path d="M0 320Q400 240 800 320"/><path d="M0 380Q400 300 800 380"/></g></svg>
     <div class="container">
       <div>
-        <nav class="crumbs" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span>/</span><span>Le Président</span></nav>
+        <nav class="crumbs" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span>/</span><a href="a-propos.html">Qui sommes-nous</a><span>/</span><span>Le mot du Président</span></nav>
         <h1>Le mot du <em>Président</em></h1>
         <p class="lead">M. Bamba Adama, Président du Conseil d’Administration d’UCAB-CI SCOOPCA, présente la vision et les engagements de l’Union.</p>
       </div>
@@ -124,14 +123,18 @@
         <p class="eyebrow">Message du PCA</p>
         <h2>Ensemble, faire de notre terre <em style="color:var(--orange)">une richesse partagée</em></h2>
         <p>Chers producteurs, chers partenaires,</p>
-        <p>L’agriculture est notre métier, et c’est aussi notre fierté. Dans les champs de Korhogo et partout où sont implantées nos coopératives, des milliers de femmes et d’hommes travaillent chaque jour pour produire une noix de cajou, un coton, un caoutchouc, un cacao, un café et un maïs de qualité. Notre Union existe pour que ce travail soit reconnu à sa juste valeur.</p>
-        <p>En créant notre Union en 2005, nos coopératives ont fait un choix simple : celui de l’union. Ensemble, nous pesons davantage face aux acheteurs, nous partageons les coûts de collecte, de stockage et de transport, et nous offrons à nos partenaires des volumes réguliers et une qualité maîtrisée.</p>
-        <p>Nos priorités sont claires. Améliorer encore la qualité de nos produits, par l’encadrement des producteurs et le contrôle de chaque lot. Renforcer la traçabilité, pour que chaque acheteur sache d’où vient ce qu’il achète. Et gérer notre Union avec rigueur et transparence, car la confiance de nos membres est notre premier capital.</p>
-        <p>À nos partenaires commerciaux, transformateurs et exportateurs, je veux dire que notre porte est ouverte. Nous cherchons des relations durables, fondées sur le respect des engagements de part et d’autre.</p>
-        <p>Je remercie nos producteurs pour leur courage, les membres du Conseil d’Administration pour leur engagement, et chacun de nos partenaires pour sa confiance.</p>
+        <p>L’agriculture est bien plus que notre métier : c’est notre identité, notre fierté et le moteur de notre développement. Depuis Korhogo et à travers l’ensemble de nos zones d’implantation, des milliers de femmes et d’hommes cultivent chaque jour avec passion des produits d’excellence : anacarde (noix de cajou), coton, hévéa, cacao, café et maïs. La mission première de l’UCAB-CI SCOOPCA est de veiller à ce que ce labeur soit valorisé et rémunéré à sa juste valeur.</p>
+        <p>Lorsque nos coopératives ont fait le choix de s’unir en 2005, notre vision était claire : l’union fait la force. Aujourd’hui, cette synergie nous permet de mutualiser nos moyens de collecte, de stockage et de logistique, de défendre équitablement les intérêts de nos membres et de garantir à nos clients des volumes réguliers ainsi qu’une qualité constante.</p>
+        <p>Face aux exigences croissantes des marchés nationaux et internationaux, notre feuille de route repose sur deux piliers fondamentaux :</p>
+        <ul class="pillars">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>L’excellence de la qualité :</strong> par l’encadrement technique rapproché de nos producteurs et un contrôle rigoureux appliqué à chaque lot.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>La gouvernance exemplaire :</strong> en gérant notre Union avec rigueur, éthique et transparence, car la confiance de nos coopératives membres demeure notre capital le plus précieux.</span></li>
+        </ul>
+        <p>À nos partenaires commerciaux, industriels, transformateurs et exportateurs : notre porte vous est grande ouverte. L’UCAB-CI SCOOPCA s’engage à bâtir avec vous des partenariats durables, fiables et mutuellement bénéfiques, fondés sur le strict respect de la parole donnée.</p>
+        <p>J’adresse ma profonde gratitude à nos braves producteurs pour leur résilience, aux membres du Conseil d’Administration pour leur dévouement, et à l’ensemble de nos partenaires pour leur confiance renouvelée.</p>
         <div class="signature">
           <strong>Bamba Adama</strong>
-          <span>Président du Conseil d’Administration, UCAB-CI SCOOPCA</span>
+          <span>Président du Conseil d’Administration UCAB-CI SCOOPCA</span>
         </div>
       </article>
     </div>

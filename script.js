@@ -72,6 +72,27 @@
     items.forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  /* Sous-menus (bouton flèche : clavier et écrans tactiles) */
+  document.querySelectorAll('.has-sub').forEach(function (item) {
+    var btn = item.querySelector('.sub-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    item.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && item.classList.contains('is-open')) {
+        item.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); btn.focus();
+      }
+    });
+  });
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.has-sub.is-open').forEach(function (item) {
+      if (!item.contains(e.target)) { item.classList.remove('is-open'); item.querySelector('.sub-toggle').setAttribute('aria-expanded', 'false'); }
+    });
+  });
+
   /* Sous-navigation de la page Filières */
   var sublinks = document.querySelectorAll('.subnav a[href^="#"]');
   if (sublinks.length && 'IntersectionObserver' in window) {

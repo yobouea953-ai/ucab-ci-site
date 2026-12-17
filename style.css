@@ -585,3 +585,41 @@ a.ccard:hover { border-color: var(--green); transform: translateY(-3px); }
 .crop .crop-art { margin-top: -32px; margin-bottom: 18px; border: 4px solid #fff; box-sizing: content-box; position: relative; z-index: 2; }
 .crop--soon .crop-art { border-color: var(--paper); }
 .crop::after { top: auto; bottom: -80px; }
+
+/* ---------- Menu déroulant (Qui sommes-nous › Le mot du Président) ---------- */
+.main-nav ul a[aria-current="true"] { color: var(--green-600); background: var(--green-100); }
+.main-nav .has-sub { position: relative; display: flex; align-items: center; }
+.main-nav .has-sub > a { padding-right: 6px; }
+.sub-toggle { display: inline-grid; place-items: center; width: 26px; height: 30px; margin-left: -2px; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--ink); cursor: pointer; }
+.sub-toggle .ic { width: 15px; height: 15px; transform: rotate(-90deg); transition: transform .25s; }
+.sub-toggle:hover { color: var(--green-600); }
+.main-nav ul.sub-menu {
+  position: absolute; top: calc(100% + 8px); left: 0; z-index: 60; min-width: 250px;
+  display: flex; flex-direction: column; gap: 2px; padding: 8px;
+  background: #fff; border: 1px solid var(--line); border-radius: 18px;
+  box-shadow: 0 24px 50px -24px rgba(11, 44, 31, .45);
+  opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s, transform .2s, visibility .2s;
+}
+.main-nav ul.sub-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+.main-nav ul.sub-menu a { border-radius: 12px; white-space: nowrap; }
+.has-sub:hover > .sub-menu, .has-sub:focus-within > .sub-menu, .has-sub.is-open > .sub-menu { opacity: 1; visibility: visible; transform: none; }
+.has-sub:hover > .sub-toggle .ic, .has-sub.is-open > .sub-toggle .ic { transform: rotate(90deg); }
+@media (max-width: 940px) {
+  .main-nav .has-sub { flex-wrap: wrap; }
+  .main-nav .has-sub > a { flex: 1; }
+  .sub-toggle { width: 44px; height: 44px; }
+  .main-nav ul.sub-menu {
+    position: static; flex-basis: 100%; min-width: 0; margin: 2px 0 6px 14px; padding: 0 0 0 12px;
+    border: 0; border-left: 2px solid var(--green-100); border-radius: 0; box-shadow: none; background: none;
+    opacity: 1; visibility: visible; transform: none;
+  }
+  .main-nav ul.sub-menu::before { display: none; }
+  .main-nav ul.sub-menu a { font-size: .98rem; padding: 10px 12px; }
+  .sub-toggle { display: none; }
+}
+
+/* Les trois piliers du mot du Président */
+.pillars { list-style: none; margin: 6px 0 22px; padding: 0; display: grid; gap: 12px; }
+.pillars li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; padding: 16px 18px; background: var(--green-100); border-radius: 16px; }
+.pillars .ic { width: 22px; height: 22px; margin-top: 3px; color: var(--green-600); }
+.pillars strong { color: var(--forest-900); }

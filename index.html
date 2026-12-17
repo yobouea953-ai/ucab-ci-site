@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=202612030958">
+<link rel="stylesheet" href="style.css?v=202612171312">
 <script>document.documentElement.classList.add('js')</script>
-<script src="script.js?v=202612030958" defer></script>
+<script src="script.js?v=202612171312" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -87,8 +87,7 @@
     <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
       <ul>
         <li><a href="index.html" aria-current="page">Accueil</a></li>
-        <li><a href="a-propos.html">Qui sommes-nous</a></li>
-        <li><a href="president.html">Le Président</a></li>
+        <li class="has-sub"><a href="a-propos.html">Qui sommes-nous</a><button class="sub-toggle" type="button" aria-expanded="false" aria-label="Afficher le sous-menu Qui sommes-nous"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><ul class="sub-menu"><li><a href="a-propos.html">Présentation de l’Union</a></li><li><a href="president.html">Le mot du Président</a></li></ul></li>
         <li><a href="filieres.html">Nos filières</a></li>
         <li><a href="galerie.html">Galerie</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -278,10 +277,10 @@
       </figure>
       <div>
         <p class="eyebrow" data-reveal>Le mot du Président</p>
-        <h2 class="section-title" id="pca-title" data-reveal>Construire, avec nos producteurs, <em>une agriculture plus forte</em></h2>
+        <h2 class="section-title" id="pca-title" data-reveal>Ensemble, faire de notre terre <em>une richesse partagée</em></h2>
         <blockquote class="pca-quote" data-reveal="2">
           <svg class="ic" aria-hidden="true"><use href="#i-quote"/></svg>
-          <p>Notre ambition est simple : que chaque kilo récolté par nos coopérateurs trouve un juste prix et un acheteur de confiance. C’est en restant unis, exigeants sur la qualité et transparents avec nos partenaires que nous ferons grandir nos filières.</p>
+          <p>Lorsque nos coopératives ont fait le choix de s’unir en 2005, notre vision était claire : l’union fait la force. Aujourd’hui, cette synergie nous permet de défendre équitablement les intérêts de nos membres et de garantir à nos clients des volumes réguliers ainsi qu’une qualité constante.</p>
         </blockquote>
         <a class="btn btn-ghost" href="president.html" data-reveal="3"><span>Lire le message du Président</span><svg class="ic ic-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>

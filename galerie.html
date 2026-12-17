@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=202612030958">
+<link rel="stylesheet" href="style.css?v=202612171312">
 <script>document.documentElement.classList.add('js')</script>
-<script src="script.js?v=202612030958" defer></script>
+<script src="script.js?v=202612171312" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -87,8 +87,7 @@
     <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
       <ul>
         <li><a href="index.html">Accueil</a></li>
-        <li><a href="a-propos.html">Qui sommes-nous</a></li>
-        <li><a href="president.html">Le Président</a></li>
+        <li class="has-sub"><a href="a-propos.html">Qui sommes-nous</a><button class="sub-toggle" type="button" aria-expanded="false" aria-label="Afficher le sous-menu Qui sommes-nous"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><ul class="sub-menu"><li><a href="a-propos.html">Présentation de l’Union</a></li><li><a href="president.html">Le mot du Président</a></li></ul></li>
         <li><a href="filieres.html">Nos filières</a></li>
         <li><a href="galerie.html" aria-current="page">Galerie</a></li>
         <li><a href="contact.html">Contact</a></li>
